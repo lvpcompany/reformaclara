@@ -151,7 +151,7 @@ footer a{color:#cfe0f4}
 </ul>
 <div class="price"><small>R$</small> 37<small>,00</small></div>
 <p style="color:var(--mut);margin:6px 0 18px">pagamento único, pelo checkout seguro</p>
-<a class="btn" id="buy" href="CHECKOUT_URL_AQUI" data-cta="offer" style="display:block">QUERO MEU ACESSO</a>
+<a class="btn" id="buy" href="https://pay.cakto.com.br/mf62gg7" data-cta="offer" style="display:block">QUERO MEU ACESSO</a>
 <p class="note">&#128274; Compra segura. Pix e cartão de crédito.</p>
 </div>
 </div>
@@ -194,7 +194,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');fbq('track','ViewContent',{content_
 }
 function track(ev,p){if(window.fbq)fbq('track',ev,p||{})}
 // propaga UTMs para o checkout
-(function(){var q=location.search;var a=document.getElementById('buy');if(q&&a&&a.href.indexOf('CHECKOUT_URL_AQUI')<0){a.href+=(a.href.indexOf('?')>-1?'&':'?')+q.slice(1)}})();
+(function(){var q=location.search;var a=document.getElementById('buy');if(q&&a){a.href+=(a.href.indexOf('?')>-1?'&':'?')+q.slice(1)}})();
 document.getElementById('buy').addEventListener('click',function(){track('InitiateCheckout',{value:37,currency:'BRL'})});
 document.querySelectorAll('[data-cta]').forEach(function(el){el.addEventListener('click',function(){track('Lead',{content_name:el.dataset.cta})})});
 // reveal
